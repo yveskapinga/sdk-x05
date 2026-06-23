@@ -1,0 +1,61 @@
+import java.text.SimpleDateFormat
+
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 34
+    namespace 'com.hftech.doorx'
+    defaultConfig {
+        applicationId "com.hftech.doorx"
+        minSdkVersion 21
+        targetSdkVersion 34
+        versionCode 4
+        versionName "1.1.9"
+
+        ndk {
+            //armeabi-v7a", "arm64-v8a 设置支持的SO库架构（开发者可以根据需要，选择一个或多个平台的so）
+            abiFilters  "armeabi-v7a","arm64-v8a"
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // 自定义APK文件名
+    android.applicationVariants.all { variant ->
+        variant.outputs.all {
+            outputFileName = "(New)doorx_v${versionName}_${releaseTime()}.apk"
+        }
+    }
+
+    sourceSets.main {
+        jniLibs.srcDir 'libs'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    namespace 'com.eyecool.irissdk_uvc'
+}
+
+//获取时间
+static def releaseTime() {
+    return new SimpleDateFormat("yyyy-MM-dd-HH-mm", Locale.CHINA).format(new Date())
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar','*.aar'])
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+    implementation 'com.google.android.material:material:1.4.0'
+    implementation 'androidx.preference:preference:1.1.1'
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'androidx.test:runner:1.2.0'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
+    implementation "androidx.recyclerview:recyclerview:1.2.1"
+    implementation project(':lib-eyecooliris-uvc')
+    implementation 'com.github.getActivity:XXPermissions:18.62'
+}

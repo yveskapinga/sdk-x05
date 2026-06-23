@@ -1,0 +1,228 @@
+<resources>
+    <string name="app_name">DoorX</string>
+    <string name="tamper_button">tamper button</string>
+    <string name="exit_button">exit button</string>
+    <string name="button_on">ON</string>
+    <string name="button_off">OFF</string>
+
+
+    <string name="action_settings">Settings</string>
+    <string name="btn_match">Match</string>
+
+    <string name="item_fingerprint">Fingerprint recognition</string>
+    <string name="item_barcode">QRcode and Barcode</string>
+    <string name="item_face">Face recognition</string>
+    <string name="item_iris">Iris Recognition</string>
+    <string name="item_printer">Printer</string>
+    <string name="item_ic">IC Card</string>
+    <string name="item_ic4442">4442 Card</string>
+    <string name="item_psam">Psam Card</string>
+    <string name="item_scanner">Scanner</string>
+    <string name="item_swipecard">Swipe Card</string>
+    <string name="item_wiegand">Wiegand test</string>
+    <string name="item_door">Door test</string>
+    <string name="item_rs232">RS232</string>
+    <string name="item_rs485">RS485</string>
+    <string name="item_led">LED</string>
+
+
+    <string name="printer_print_text">Print Text</string>
+    <string name="printer_print_image">Print Image</string>
+    <string name="printer_print_qr">Print QR</string>
+    <string name="printer_print_bigdata">Print Big Data</string>
+    <string name="printer_print_update">Printer Update</string>
+
+
+    <string name="printer_state">Printer Status : %s</string>
+    <string name="printer_rom_version">Printer ver : %s</string>
+    <string name="printer_state_connected">Connected</string>
+    <string name="printer_state_disconnected">Disconnected</string>
+
+
+    <string name="psam_reset">Psam Reset</string>
+    <string name="psam_apdu">Psam Apdu</string>
+    <string name="psam_close">Psam Close</string>
+
+
+    <string name="ic_reset">IC Reset</string>
+    <string name="ic_apdu">IC Apdu</string>
+    <string name="ic_close">IC Close</string>
+
+
+    <string name="wiegand_open">Wiegand Open</string>
+    <string name="wiegand_send">Wiegand Send</string>
+    <string name="wiegand_read">Wiegand Read</string>
+    <string name="wiegand_format">Wiegand Format</string>
+    <string name="wiegand_format_26">W26</string>
+    <string name="wiegand_format_34">W34</string>
+    <string name="wiegand_format_56">W56</string>
+    <string name="wiegand_format_58">W58</string>
+    <string name="wiegand_format_64">W64</string>
+    <string name="wiegand_format_66">W66</string>
+    <string name="wiegand_format_72">W72</string>
+    <string name="wiegand_close">Wiegand Close</string>
+    <string name="wiegand_reading">Wiegand Reading...</string>
+
+    <string name="led_white">LED WHITE</string>
+    <string name="led_red">LED RED</string>
+    <string name="led_green">LED GREEN</string>
+
+    <string name="commom_open_success">Open Success</string>
+    <string name="commom_open_fail">Open Failed</string>
+    <string name="commom_operation_fail">operation failed</string>
+
+    <string-array name="mc_type">
+        <item>SLE4442</item>
+        <item>SLE4428</item>
+    </string-array>
+
+    <string name="scan_open">Open</string>
+    <string name="scan_close">Close</string>
+    <string name="scan_trigger">Trigger</string>
+    <string name="scan_open_success">Connect Success</string>
+    <string name="scan_open_fail">Connect Fail</string>
+    <string name="scan_state">Scanner Status : %s</string>
+
+    <string name="swipecard_open">Open</string>
+    <string name="swipecard_close">Close</string>
+    <string name="swipecard_swipe">Swipe Card</string>
+    <string name="swipecard_open_success">Open Success</string>
+    <string name="swipecard_open_fail">Open Fail</string>
+    <string name="swipecard_swipe_timeout">Swipe card timeout!!</string>
+
+    <string name="btn_enrol">Enrol</string>
+    <string name="btn_capture">Capture</string>
+
+    <string name="rd_text1">ANSI378-2004</string>
+    <string name="rd_text2">ISO19794-2005</string>
+    <string name="rd_text3">Default</string>
+
+    <string name="action_dir0">Default</string>
+    <string name="action_dir1">Mirror Vertically </string>
+    <string name="action_dir2">Mirror Horizontally</string>
+    <string name="action_dir3">Rotate 180</string>
+
+    <string name="action_test">Match Test</string>
+
+
+    <string name="tv_ready"></string>
+    <string name="tv_null"></string>
+
+
+    <!--common-->
+    <string name="common_type">Type</string>
+    <string name="common_time">Time</string>
+    <string name="common_length">Length</string>
+    <string name="common_open">On</string>
+    <string name="common_close">Off</string>
+    <string name="common_confirm">Confirm</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save_success">Save Success</string>
+    <string name="common_count">Count</string>
+    <string name="common_camera_sound_on">Sound On</string>
+    <string name="common_save_error_img">Save Error Image</string>
+    <string name="common_title">Title</string>
+    <string name="common_delay">Delay</string>
+    <string name="common_scan">Scan</string>
+    <string name="common_enable_center_decoding">Enable Center Decoding </string>
+    <string name="common_disable_center_decoding">Disable Center Decoding </string>
+    <string name="common_center_decoding_calibration">Center Decoding Calibration</string>
+
+
+    <!--iris-->
+    <string name="txt_error_permission">User not authorized</string>
+    <string name="start_iris">Iris acquisition</string>
+    <string name="start_102_iris">102-A Iris acquistion</string>
+    <string name="start_comp_iris">Compatibility mode</string>
+    <string name="start_iris_binocular">Iris binocular acquistion</string>
+    <string name="enroll">Enrollment</string>
+    <string name="verify">Verification</string>
+    <string name="open_camera">Open Camera</string>
+    <string name="close_camera">Close Camera</string>
+    <string name="open_light">Open Light</string>
+    <string name="close_light">Close Light</string>
+    <string name="capture">Capture</string>
+    <string name="capture_success">Capture Success</string>
+    <string name="acquire_image">Acquire Image</string>
+    <string name="quality_score">Quality Score</string>
+    <string name="cancel">Cancel</string>
+    <string name="enroll_success">Enrollment succeeded</string>
+    <string name="enroll_failed">Enrollment failed</string>
+    <string name="verify_success">Verification succeeded.</string>
+    <string name="verify_failed">Verification failed.</string>
+    <string name="enroll_progress">Enrollment Progress</string>
+    <string name="acquire_success">Image acquisition succeeded</string>
+    <string name="acquire_failed">Failed to get image</string>
+    <string name="too_closer">Too closer</string>
+    <string name="too_far">Too far</string>
+    <string name="keep_away">Move backwards</string>
+    <string name="be_closer">Get closer</string>
+    <string name="eye_open">Keep your eyes open</string>
+    <string name="no_iris_detected">No iris detected</string>
+    <string name="iris_location_failed">Location failed</string>
+    <string name="iris_pool_quality">Pool quality</string>
+    <string name="open_eyes_wide">Please open eyes wide</string>
+    <string name="verifying">Verifying...</string>
+    <string name="not_enroll">No iris, please enroll</string>
+    <string name="text_auth_success">Activation successful</string>
+    <string name="text_auth_fail">Activation fails</string>
+    <string name="text_mirror">Mirror</string>
+    <string name="text_flip">Flip</string>
+    <string name="text_outdoor">Outdoor mode</string>
+    <string name="text_split">split</string>
+    <string name="focal_length">Focal length</string>
+    <string name="cm_25">25cm</string>
+    <string name="cm_30">30cm</string>
+    <string name="loop_test">Loop Test</string>
+    <string name="color_card_detection">Color card detection</string>
+    <string name="dirty_spot_detection">Dirty spot detection</string>
+    <string name="start_test">Start testing</string>
+    <string name="exit">Exit</string>
+    <string name="data_write_success">The modification was successful</string>
+    <string name="data_write_failed">The modification failed</string>
+
+    <string name="door_signal_duration">signal duration(ms)</string>
+    <string name="item_nfc">NFC Reader</string>
+    <string name="title_activity_sip_settings">SipSettingsActivity</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <!-- fp -->
+
+    <string name="text_device">Device</string>
+    <string name="text_info">Image Info</string>
+    <string name="text_template">Upload Template</string>
+    <string name="text_template_Type">Template Type: </string>
+    <string name="text_user_id">Input User Id: </string>
+    <string name="text_buffer_id">Input Buffer Id: </string>
+
+    <string name="text_image_Type">Image Type: </string>
+    <string name="text_fir_Type">Fir Type: </string>
+    <string name="btn_clear_mb">Clear</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_init">Init</string>
+    <string name="btn_enroll">Enroll</string>
+    <string name="btn_verify">Verify</string>
+    <string name="btn_remove">Remove</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_db_show">DB Show</string>
+    <string name="btn_export_template">Export Template</string>
+    <string name="btn_export_image">Export Image</string>
+    <string name="btn_upload">Upload</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_capacity">Capacity</string>
+    <string name="btn_mode">Mode Change</string>
+</resources>

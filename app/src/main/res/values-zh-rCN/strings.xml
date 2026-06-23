@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DoorX</string>
+
+    <string name="tamper_button">防拆开关</string>
+    <string name="exit_button">门禁开关</string>
+    <string name="button_on">ON</string>
+    <string name="button_off">OFF</string>
+
+    <string name="item_fingerprint">指纹识别</string>
+    <string name="item_barcode">条码扫描</string>
+    <string name="item_face">人脸识别</string>
+    <string name="item_iris">虹膜识别</string>
+    <string name="item_printer">打印机</string>
+    <string name="item_ic">IC 读卡器</string>
+    <string name="item_scanner">条码扫描</string>
+    <string name="item_psam">Psam卡</string>
+    <string name="item_ic4442">SLE4442卡</string>
+    <string name="item_swipecard">磁条卡</string>
+    <string name="item_door">门锁控制</string>
+    <string name="item_rs232">RS232</string>
+    <string name="item_rs485">RS485</string>
+    <string name="item_led">LED</string>
+
+    <string name="printer_print_text">打印文本</string>
+    <string name="printer_print_image">打印图片</string>
+    <string name="printer_print_qr">打印条码</string>
+    <string name="printer_print_bigdata">大数据通信</string>
+    <string name="printer_print_update">打印机升级</string>
+    <string name="printer_state">打印机状态 : %s</string>
+    <string name="printer_rom_version">打印机版本 : %s</string>
+    <string name="printer_state_connected">已连接</string>
+    <string name="printer_state_disconnected">断开连接</string>
+
+    <string name="psam_reset">Psam复位</string>
+    <string name="psam_apdu">Psam指令</string>
+    <string name="psam_close">Psam关闭</string>
+
+    <string name="ic_reset">IC 复位</string>
+    <string name="ic_apdu">IC 指令</string>
+    <string name="ic_close">IC 关闭</string>
+    <string-array name="mc_type">
+        <item>SLE4442</item>
+        <item>SLE4428</item>
+    </string-array>
+
+    <string name="scan_open">打开</string>
+    <string name="scan_close">关闭</string>
+    <string name="scan_trigger">触发</string>
+    <string name="scan_open_success">打开成功</string>
+    <string name="scan_open_fail">打开失败</string>
+    <string name="scan_state">扫描头状态 : %s</string>
+
+    <string name="swipecard_open">打开</string>
+    <string name="swipecard_close">关闭</string>
+    <string name="swipecard_swipe">触发</string>
+    <string name="swipecard_open_success">打开成功</string>
+    <string name="swipecard_open_fail">打开失败</string>
+    <string name="swipecard_swipe_timeout">刷卡超时</string>
+
+
+    <string name="action_settings">Settings</string>
+    <string name="btn_match">Match</string>
+    <string name="btn_enrol">Enrol</string>
+    <string name="btn_capture">Capture</string>
+
+    <string name="rd_text1">ANSI378-2004</string>
+    <string name="rd_text2">ISO19794-2005</string>
+    <string name="rd_text3">Default</string>
+
+    <string name="action_dir0">Default</string>
+    <string name="action_dir1">Mirror Vertically </string>
+    <string name="action_dir2">Mirror Horizontally</string>
+    <string name="action_dir3">Rotate 180</string>
+
+    <string name="action_test">Match Test</string>
+
+
+
+    <string name="tv_ready"></string>
+    <string name="tv_null"></string>
+
+
+    <!--common-->
+    <string name="common_type">类型</string>
+    <string name="common_time">时间</string>
+    <string name="common_length">长度</string>
+    <string name="common_confirm">确定</string>
+    <string name="common_open">开</string>
+    <string name="common_close">关</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_save_success">保存成功</string>
+    <string name="common_count">次数</string>
+    <string name="common_camera_sound_on">开启声音</string>
+    <string name="common_save_error_img">保存误码图片</string>
+    <string name="common_title">标题</string>
+    <string name="common_delay">延时</string>
+    <string name="common_scan">扫码</string>
+
+    <string name="common_enable_center_decoding">开启中心解码</string>
+    <string name="common_disable_center_decoding">关闭中心解码</string>
+    <string name="common_center_decoding_calibration">中心解码校准</string>
+
+
+    <string name="item_wiegand">韦根调试</string>
+    <string name="wiegand_open">韦根打开</string>
+    <string name="wiegand_send">韦根发送</string>
+    <string name="wiegand_read">韦根接收</string>
+    <string name="wiegand_format">韦根格式</string>
+    <string name="wiegand_format_26">W26</string>
+    <string name="wiegand_format_34">W34</string>
+    <string name="wiegand_format_56">W56</string>
+    <string name="wiegand_format_58">W58</string>
+    <string name="wiegand_format_64">W64</string>
+    <string name="wiegand_format_66">W66</string>
+    <string name="wiegand_format_72">W72</string>
+    <string name="wiegand_close">韦根关闭</string>
+    <string name="wiegand_reading">正在接收数据...</string>
+
+    <string name="led_white">白灯</string>
+    <string name="led_red">红灯</string>
+    <string name="led_green">绿灯</string>
+
+    <string name="commom_open_success">打开成功</string>
+    <string name="commom_open_fail">打开失败</string>
+    <string name="commom_operation_fail">操作失败</string>
+
+    <!--iris-->
+    <string name="txt_error_permission">权限检测失败，请检查应用权限设置</string>
+    <string name="start_iris">虹膜采集</string>
+    <string name="start_102_iris">102-A虹膜采集</string>
+    <string name="start_comp_iris">兼容模式</string>
+    <string name="start_iris_binocular">虹膜双目采集</string>
+    <string name="enroll">注册</string>
+    <string name="verify">认证</string>
+    <string name="open_camera">打开摄像头</string>
+    <string name="close_camera">关闭摄像头</string>
+    <string name="open_light">开灯</string>
+    <string name="close_light">关灯</string>
+    <string name="capture">抓拍</string>
+    <string name="capture_success">抓拍成功</string>
+    <string name="acquire_image">获取图像</string>
+    <string name="quality_score">质量分数</string>
+    <string name="cancel">取消</string>
+    <string name="enroll_success">注册成功</string>
+    <string name="enroll_failed">注册失败</string>
+    <string name="verify_success">认证成功</string>
+    <string name="verify_failed">认证失败</string>
+    <string name="enroll_progress">注册进度</string>
+    <string name="acquire_success">获取图像成功</string>
+    <string name="acquire_failed">获取图像失败</string>
+    <string name="too_closer">太近</string>
+    <string name="too_far">太远</string>
+    <string name="keep_away">请向后远离一点</string>
+    <string name="be_closer">请向前靠近一点</string>
+    <string name="eye_open">请睁大眼睛</string>
+    <string name="no_iris_detected">未检测到虹膜</string>
+    <string name="iris_location_failed">定位失败</string>
+    <string name="iris_pool_quality">质量差</string>
+    <string name="open_eyes_wide">请睁大眼睛</string>
+    <string name="verifying">认证中...</string>
+    <string name="not_enroll">未注册虹膜，请先注册虹膜</string>
+    <string name="text_auth_success">激活成功</string>
+    <string name="text_auth_fail">激活失败</string>
+    <string name="text_mirror">镜像</string>
+    <string name="text_flip">翻转</string>
+    <string name="text_outdoor">户外模式</string>
+    <string name="text_split">拆分</string>
+    <string name="focal_length">焦距</string>
+    <string name="cm_25">25cm</string>
+    <string name="cm_30">30cm</string>
+    <string name="loop_test">循环测试</string>
+    <string name="color_card_detection">色卡检测</string>
+    <string name="dirty_spot_detection">脏点检测</string>
+    <string name="start_test">开始测试</string>
+    <string name="exit">退出</string>
+    <string name="data_write_success">修改成功</string>
+    <string name="data_write_failed">修改失败</string>
+
+    <string name="door_signal_duration">信号持续时间(毫秒)</string>
+    <string name="item_nfc">NFC 读卡</string>
+
+    <string name="title_activity_sip_settings">SipSettingsActivity</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <!-- fp -->
+
+    <string name="text_device">Device</string>
+    <string name="text_info">Image Info</string>
+    <string name="text_template">Upload Template</string>
+    <string name="text_template_Type">Template Type: </string>
+    <string name="text_user_id">Input User Id: </string>
+    <string name="text_buffer_id">Input Buffer Id: </string>
+
+    <string name="text_image_Type">Image Type: </string>
+    <string name="text_fir_Type">Fir Type: </string>
+    <string name="btn_clear_mb">Clear</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_init">Init</string>
+    <string name="btn_enroll">Enroll</string>
+    <string name="btn_verify">Verify</string>
+    <string name="btn_remove">Remove</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_db_show">DB Show</string>
+    <string name="btn_export_template">Export Template</string>
+    <string name="btn_export_image">Export Image</string>
+    <string name="btn_upload">Upload</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_capacity">Capacity</string>
+    <string name="btn_mode">Mode Change</string>
+</resources>

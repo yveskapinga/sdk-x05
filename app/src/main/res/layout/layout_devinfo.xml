@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    android:layout_margin="5dp"
+    android:orientation="horizontal"
+
+    android:padding="@dimen/dp_10"
+    android:gravity="center_horizontal">
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1.5"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/tv_model"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FP09"
+            android:textColor="@color/colorTitle"
+            android:textSize="35sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_sn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="sn:8602598452321686"
+            android:layout_marginTop="@dimen/dp_4"
+            android:textColor="@color/colorTitle"
+            />
+
+        <TextView
+            android:id="@+id/tv_rom_ver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="rom : v1.20"
+            android:layout_marginTop="@dimen/dp_4"
+            android:textColor="@color/colorTitle"
+            />
+        <TextView
+            android:id="@+id/tv_app_ver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="app : v1.00 2023.03.11"
+            android:layout_marginTop="@dimen/dp_4"
+            android:textColor="@color/colorTitle"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="fitCenter"
+            android:src="@drawable/bg_dev_info"/>
+
+    </LinearLayout>
+
+
+
+</LinearLayout>

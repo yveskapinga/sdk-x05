@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array  name="hby_extend_funs">
+        <item>hby_phone_disable</item>
+        <item>hby_bt_disable</item>
+        <item>hby_wifi_disable</item>
+        <item>hby_install_verify_password</item>
+        <item>hby_settings_verify_password</item>
+        <item>hby_apk_install_disable</item>
+    </string-array>
+</resources>
